@@ -135,10 +135,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="index.html">Mantra <span>for Basket</span></a>
+    <a class="brand" href="basket.html">Mantra <span>for Basket</span></a>
     <span class="label">Guía · versión 2.0 Alpha</span>
     <nav class="langs" aria-label="Lingua / Language"><a href="guida_mfb.html" hreflang="it">IT</a><a href="guida_mfb_en.html" hreflang="en">EN</a><a href="guida_mfb_es.html" hreflang="es" aria-current="true">ES</a><a href="guida_mfb_fr.html" hreflang="fr">FR</a></nav>
-    <a class="back" href="index.html">← Volver a la página de descargas</a>
+    <a class="back" href="basket.html">← Volver a la página de descargas</a>
   </div>
 </header>
 
@@ -195,7 +195,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
             <li>usa la misma frecuencia de fotogramas (por ejemplo 25 o 30 fps) y no interrumpas las grabaciones.</li>
           </ul></div></li>
       </ol>
-      <div class="note"><span class="label">Con Mantra 360 es automático</span><p>Si grabas con una cámara 360°, Mantra 360 obtiene el partido y el marcador de la misma grabación: los dos vídeos ya están sincronizados y duran lo mismo. Los consejos para colocar la cámara 360° están en la sección <a href="index.html#riprese">Grabación</a> de la página de descargas.</p></div>
+      <div class="note"><span class="label">Con Mantra 360 es automático</span><p>Si grabas con una cámara 360°, Mantra 360 obtiene el partido y el marcador de la misma grabación: los dos vídeos ya están sincronizados y duran lo mismo. Los consejos para colocar la cámara 360° están en la sección <a href="basket.html#riprese">Grabación</a> de la página de descargas.</p></div>
       <div class="note warn"><span class="label">Cómo saber si están desincronizados</span><p>En AUTOPILOT el marcador cambia antes o después de la canasta que ves en el vídeo. En ese caso revisa cómo has recortado el inicio de los dos vídeos.</p></div>
       <h3>Instalación</h3>
       <ol class="steps">
@@ -566,7 +566,7 @@ if("IntersectionObserver" in window){
 }
 /* aperta dal programma (file sul computer): niente link alla pagina dei download */
 if(location.protocol==="file:"){
-  document.querySelectorAll('a[href="index.html"], a[href^="index.html#"]').forEach(x=>{
+  document.querySelectorAll('a[href="basket.html"], a[href^="index.html#"]').forEach(x=>{
     if(x.classList.contains("back")) x.remove(); else {x.removeAttribute("href"); x.style.cursor="default";}
   });
 }

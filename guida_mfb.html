@@ -135,10 +135,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="index.html">Mantra <span>for Basket</span></a>
+    <a class="brand" href="basket.html">Mantra <span>for Basket</span></a>
     <span class="label">Guida · versione 2.0 Alpha</span>
     <nav class="langs" aria-label="Lingua / Language"><a href="guida_mfb.html" hreflang="it" aria-current="true">IT</a><a href="guida_mfb_en.html" hreflang="en">EN</a><a href="guida_mfb_es.html" hreflang="es">ES</a><a href="guida_mfb_fr.html" hreflang="fr">FR</a></nav>
-    <a class="back" href="index.html">← Torna alla pagina dei download</a>
+    <a class="back" href="basket.html">← Torna alla pagina dei download</a>
   </div>
 </header>
 
@@ -194,7 +194,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
             <li>usa la stessa frequenza di fotogrammi (per esempio 25 o 30 fps) e non interrompere le registrazioni.</li>
           </ul></div></li>
       </ol>
-      <div class="note"><span class="label">Con Mantra 360 è automatico</span><p>Se riprendi con una camera 360°, Mantra 360 ricava partita e tabellone dalla stessa registrazione: i due video sono già sincronizzati e durano uguale. I consigli per piazzare la camera 360° sono nella sezione <a href="index.html#riprese">Riprese</a> della pagina dei download.</p></div>
+      <div class="note"><span class="label">Con Mantra 360 è automatico</span><p>Se riprendi con una camera 360°, Mantra 360 ricava partita e tabellone dalla stessa registrazione: i due video sono già sincronizzati e durano uguale. I consigli per piazzare la camera 360° sono nella sezione <a href="basket.html#riprese">Riprese</a> della pagina dei download.</p></div>
       <div class="note warn"><span class="label">Come capire se sono fuori sincrono</span><p>In AUTOPILOT il punteggio cambia prima o dopo il canestro che vedi nel video. In quel caso ricontrolla il taglio iniziale dei due video.</p></div>
       <h3>Installazione</h3>
       <ol class="steps">
@@ -565,7 +565,7 @@ if("IntersectionObserver" in window){
 }
 /* aperta dal programma (file sul computer): niente link alla pagina dei download */
 if(location.protocol==="file:"){
-  document.querySelectorAll('a[href="index.html"], a[href^="index.html#"]').forEach(x=>{
+  document.querySelectorAll('a[href="basket.html"], a[href^="index.html#"]').forEach(x=>{
     if(x.classList.contains("back")) x.remove(); else {x.removeAttribute("href"); x.style.cursor="default";}
   });
 }

@@ -135,10 +135,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="index.html">Mantra <span>for Basket</span></a>
+    <a class="brand" href="basket.html">Mantra <span>for Basket</span></a>
     <span class="label">Guide · version 2.0 Alpha</span>
     <nav class="langs" aria-label="Lingua / Language"><a href="guida_mfb.html" hreflang="it">IT</a><a href="guida_mfb_en.html" hreflang="en">EN</a><a href="guida_mfb_es.html" hreflang="es">ES</a><a href="guida_mfb_fr.html" hreflang="fr" aria-current="true">FR</a></nav>
-    <a class="back" href="index.html">← Retour à la page de téléchargement</a>
+    <a class="back" href="basket.html">← Retour à la page de téléchargement</a>
   </div>
 </header>
 
@@ -195,7 +195,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
             <li>utilisez la même fréquence d'images (par exemple 25 ou 30 i/s) et n'interrompez pas les enregistrements.</li>
           </ul></div></li>
       </ol>
-      <div class="note"><span class="label">Automatique avec Mantra 360</span><p>Si vous filmez avec une caméra 360°, Mantra 360 tire le match et le tableau du même enregistrement : les deux vidéos sont déjà synchronisées et ont la même durée. Les conseils pour placer la caméra 360° se trouvent dans la section <a href="index.html#riprese">Tournage</a> de la page de téléchargement.</p></div>
+      <div class="note"><span class="label">Automatique avec Mantra 360</span><p>Si vous filmez avec une caméra 360°, Mantra 360 tire le match et le tableau du même enregistrement : les deux vidéos sont déjà synchronisées et ont la même durée. Les conseils pour placer la caméra 360° se trouvent dans la section <a href="basket.html#riprese">Tournage</a> de la page de téléchargement.</p></div>
       <div class="note warn"><span class="label">Comment savoir si elles sont désynchronisées</span><p>Dans AUTOPILOT, le score change avant ou après le panier que vous voyez dans la vidéo. Dans ce cas, vérifiez la coupe du début des deux vidéos.</p></div>
       <h3>Installation</h3>
       <ol class="steps">
@@ -566,7 +566,7 @@ if("IntersectionObserver" in window){
 }
 /* aperta dal programma (file sul computer): niente link alla pagina dei download */
 if(location.protocol==="file:"){
-  document.querySelectorAll('a[href="index.html"], a[href^="index.html#"]').forEach(x=>{
+  document.querySelectorAll('a[href="basket.html"], a[href^="index.html#"]').forEach(x=>{
     if(x.classList.contains("back")) x.remove(); else {x.removeAttribute("href"); x.style.cursor="default";}
   });
 }
